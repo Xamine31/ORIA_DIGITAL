@@ -1,0 +1,6 @@
+ORIA Digital — Refonte noir, or et blanc
+4 pages : Accueil, Prestations, À propos, Contact.
+
+Décompressez et importez tous les fichiers à la racine du dépôt GitHub Pages.
+Sauvegardez le site existant avant de remplacer les fichiers.
+Le formulaire utilise FormSubmit : vérifiez la réception des e-mails LWS et activez FormSubmit si nécessaire.
